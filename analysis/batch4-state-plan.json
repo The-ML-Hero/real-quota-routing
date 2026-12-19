@@ -1,0 +1,23 @@
+{
+  "defined_utc": "2026-11-04T17:19:56Z",
+  "reason": "Apply the same strong current-state control to both already-planned real MNIST batch sizes, before examining batch4 control outcomes",
+  "source": "Same comparison/src/PLAN.json source hashes and unchanged forecast",
+  "batch": 4,
+  "layout": "shared",
+  "period_ms": 100,
+  "load": 0.75,
+  "seconds": 15,
+  "seeds": [
+    7161,
+    7162,
+    7163,
+    7164,
+    7165
+  ],
+  "policies": [
+    "least_queue",
+    "ready_gate",
+    "budget"
+  ],
+  "timing": "After other extensions AND kernel statistics fd is released; no timing-instrumentation contamination"
+}

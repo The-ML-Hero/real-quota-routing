@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-04T16:29:12Z",
+  "scope": "Additional prognostic analysis on monitoring runs; defined before those runs begin; no change to frozen experiment",
+  "sha256": {
+    "analyze.py": "130e5cbc2a8bfc52b64878c4bebe0f18b1f42fe107e4adbc1ec3a2b4622d835f",
+    "predictor.py": "5fc3a4475d4f955dce92139dc0aa7cff40dd066b7b8a84f7ba0b2dd1ca79bb4c"
+  },
+  "amendments": [
+    {
+      "utc": "2026-11-04T17:06:26Z",
+      "before_monitoring_block": true,
+      "change": "Paired seed bootstrap MAE reduction against all raw/conditioned latency controls; no change to prediction inputs or frozen experiments."
+    }
+  ]
+}

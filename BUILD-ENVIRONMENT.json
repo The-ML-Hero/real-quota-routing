@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-11-05T03:45:13Z",
+  "platform": {
+    "system": "Linux",
+    "node": "heart",
+    "release": "7.2.11-arch1-1",
+    "version": "#1 SMP PREEMPT_DYNAMIC Fri, 16 Oct 2026 00:28:58 +0000",
+    "machine": "x86_64",
+    "processor": ""
+  },
+  "python": "3.14.8",
+  "numpy": "2.5.4",
+  "matplotlib": "3.10.8",
+  "application_source_commit": "b48b4bebc26404b485e6d328ec470cabe7e87d95",
+  "application_tracked_changes": "",
+  "dependencies_sha256": {
+    ".tools/wasmtime": "983e57573a320cf44c93ccaa571a25640cf38b15e8e14160aa7bb919336caae8",
+    ".build/inference.wasm": "46838f681613bee3de8e35341ae552bd457299d9bef424bfa371300df9946fb1",
+    "configs/models/mnist-mlp-v1.bin": "d25fb9c3c3d74a996797736ac0b85b907c52c8fa890769abfc938b9302662111",
+    "configs/models/mnist-mlp-v1.json": "8dbdb9736dac64816e45de0ed0b329c71a0c856795267ba2731397fc61f53861",
+    ".build/mnist/t10k-images-idx3-ubyte.gz": "8d422c7b0a1c1c79245a5bcf07fe86e33eeafee792b84584aec276f5a2dbc4e6",
+    ".build/mnist/t10k-labels-idx1-ubyte.gz": "f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6"
+  },
+  "artifact_scope": "Original and revised real-quota studies, interrupted runs, development attempts, declared extensions, raw outcomes and exact inference runtime/model dependencies; no external publishing"
+}

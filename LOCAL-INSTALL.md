@@ -1,0 +1,1 @@
+Code, observer binaries and reports are copied here. Large raw results and exact application dependencies link to the workspace artifact at /home/nerona/Documents/Codex/2026-11-03/can-x20/outputs/real-quota-routing. This local convenience installation is not standalone. The verified reproducibility ZIP beside the workspace artifact is standalone and materializes its dependencies.

@@ -1,0 +1,7 @@
+{
+  "defined_utc": "2026-11-04T17:09:16Z",
+  "purpose": "Measure BPF program-body CPU including callbacks outside target subtree, separately after primary performance study",
+  "instrumentation": "Temporary BPF_STATS_RUN_TIME fd; sample 4 observer programs every100ms; fd closes automatically; do not add again to worker CPU",
+  "benchmark": "least_queue_monitor_on,3newseeds7151..7153,10seconds,shared100msbatch1,nominal75%load",
+  "helper_sha256": "58ce279bc616cd484178041c99734c4cbb8dd713987e9dc312cf0d4bf7b720ae"
+}

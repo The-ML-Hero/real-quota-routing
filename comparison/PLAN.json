@@ -1,0 +1,37 @@
+{
+  "defined_utc": "2026-11-04T16:52:00Z",
+  "purpose": "Additional strong observed-state control before extension data exist; original frozen matrix unchanged",
+  "policies": [
+    "least_queue",
+    "ready_gate",
+    "budget"
+  ],
+  "seeds": [
+    7141,
+    7142,
+    7143,
+    7144,
+    7145
+  ],
+  "seconds": 15,
+  "layout": "shared",
+  "period_ms": 100,
+  "batch": 1,
+  "load": 0.75,
+  "comparison": "Quota forecast versus shortest queue restricted to replicas whose quota ancestors are not currently throttled on that replica CPU; when all blocked use shortest queue; no future refill/remaining state used by ready_gate",
+  "sha256": {
+    "observer.c": "5e36c2e8af0aa17416b74e0045fd9ba3eca83e1a5552e54ce4ace9550e1fe2a6",
+    "observer.bpf.c": "e3b927097fc47dd907a8d1b40be5796e2a12d66e782821c7adeb52053510022e",
+    "dump_btf.c": "b9201a80d4a1ac8f43b70ecf53646ec48c42b52fb6d9d857b61f68a1e025eb0f",
+    "start-observer.sh": "9bff2b052e6ab259508fc428690475ad0b875d643f7d4fd0f06d39497166db86",
+    "worker.py": "2515d9060f5bf8a819b9704e39e20d268dd87dacc5159f51b9b284c215573bc4",
+    "prequal.py": "3ae498f3455bc06481c27b50d06d39fe95a669b3c3677e3b4ebb21b5e775baa5",
+    "budget.py": "35c4b8bfc3c7c3ad7b4d117fd959a82f13cc1338299c5d73154bb72d859a386c",
+    "test_mechanisms.py": "b31db7c4f891cd15544c32cd043b0b9c61857d0b5980af12757e651dad987fc8",
+    "prepare_mnist.py": "3f100a05e61e4be5751c2bda499811955e6eb3c1cba04439858062eb70015cb0",
+    "run.py": "ebf1ee2cb08215ed80ee2793ab017fc199080c522bc146d39e87587d3a72a01c",
+    "audit.py": "7442beb0bc832efda45aa5e24c0b89c0bc4ee511a4212038632f797b335f952e",
+    "study.py": "0ea898fdecc5fa14634f4ab5f61578bb827ae0c91b65a7a56c59babf053b437e"
+  },
+  "differences": "Only adds ready_gate policy and its argument/telemetry guards to harness; original forecast and existing controls unchanged"
+}

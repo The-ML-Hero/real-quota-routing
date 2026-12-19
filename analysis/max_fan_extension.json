@@ -1,0 +1,13 @@
+{
+  "reason": "Cooling changed at the user's request after unrelated Flutter/Gradle activity overlapped the primary block.",
+  "scope": "Additional validation, separate from the original frozen matrix; retain original outcomes and do not substitute silently.",
+  "layout": "shared",
+  "period_ms": 100,
+  "batch": 1,
+  "load": 0.75,
+  "seconds": 15,
+  "seeds": [7131,7132,7133,7134,7135],
+  "policies": ["least_queue","budget"],
+  "timing": "After all original study blocks; only if the observer has at least 240 seconds remaining, otherwise restart the observer before running.",
+  "validity": "Do not describe this as quiet-host validation unless host diagnostics show no overlapping external work. Maximum cooling is not CPU isolation."
+}
